@@ -635,33 +635,46 @@ function defaultContent() {
       signName: 'Your Name', signTitle: 'Executive Director, BNI Kutch'
     },
     stats: {
-      on: true, title: 'This Month in Numbers',
+      on: true, title: 'Stats as of 30 November 2026',
       items: [
-        { value: '1,250', label: 'Referrals passed' },
-        { value: '₹4.2 Cr', label: 'Business closed (TYFCB)' },
-        { value: '180', label: 'Visitors' },
-        { value: '960', label: 'One-to-Ones' }
+        { value: '₹605.12 Cr', label: 'BNI Kutch TYFCB' },
+        { value: '36,020', label: 'BNI Kutch referrals' },
+        { value: '2,706', label: 'BNI Kutch visitors' },
+        { value: '34,890', label: 'BNI Kutch 1-2-1s' },
+        { value: '221', label: 'BNI Kutch active members' },
+        { value: '358,477', label: 'Global members' },
+        { value: '11,948', label: 'Global chapters' },
+        { value: '76', label: 'Global countries' },
+        { value: '17.08 Million', label: 'Global referrals (Nov 25 - Oct 26)' },
+        { value: '$26.07 Billion', label: 'Global business (Nov 25 - Oct 26)' },
+        { value: '76,693', label: 'India members' },
+        { value: '1,591', label: 'India chapters' },
+        { value: '151', label: 'India cities' },
+        { value: '49,91,309', label: 'India referrals passed' },
+        { value: '₹61,662 Cr', label: 'India business in the last 12 months' },
+        { value: '₹83.97 Lakh', label: 'India average value of a seat per annum' }
       ]
     },
     chapters: {
       on: true, title: 'Chapter Scoreboard',
       rows: [
-        { chapter: 'Chapter A', members: '52', referrals: '480', business: '₹1.6 Cr' },
-        { chapter: 'Chapter B', members: '45', referrals: '410', business: '₹1.4 Cr' },
-        { chapter: 'Chapter C', members: '38', referrals: '360', business: '₹1.2 Cr' }
+        { chapter: 'Neptune', members: '', referrals: '', business: '' },
+        { chapter: 'Fortune', members: '', referrals: '', business: '' },
+        { chapter: 'Genesis', members: '', referrals: '', business: '' },
+        { chapter: 'Sharks', members: '', referrals: '', business: '' }
       ]
     },
     gallery: { on: true, title: 'Glimpses From Our Meetings', captions: ['', '', '', ''] },
     spotlight: {
-      on: true, title: 'Member Spotlight', name: 'Member Name', business: 'Business Name · Category', chapter: 'Chapter A',
+      on: true, title: 'Member Spotlight', name: 'Member Name', business: 'Business Name · Category', chapter: 'Neptune',
       story: 'Share how this member’s business grew through referrals: the client they served, who referred them and what it meant for their business.'
     },
     thanks: { on: true, title: 'Thank You for Closed Business', rows: [{ from: 'Member Name', to: 'Member Name', amount: '₹50,000' }] },
     newMembers: {
       on: true, title: 'Welcome Our New Members',
       rows: [
-        { name: 'New Member Name', category: 'Chartered Accountant', chapter: 'Chapter A' },
-        { name: 'New Member Name', category: 'Interior Designer', chapter: 'Chapter B' }
+        { name: 'New Member Name', category: 'Chartered Accountant', chapter: 'Neptune' },
+        { name: 'New Member Name', category: 'Interior Designer', chapter: 'Fortune' }
       ]
     },
     birthdays: { on: true, title: 'Happy Birthday', month: String(now.getMonth() + 1), wish: 'Warm wishes to our members celebrating this month.' },
@@ -1101,7 +1114,7 @@ var FORM = [
   ] },
   { id: 'stats', title: 'This month in numbers', toggle: true, fields: [
     { path: 'stats.title', label: 'Section title' },
-    { type: 'rows', path: 'stats.items', add: 'Add number', max: 6, cols: [['value', 'Number'], ['label', 'What it counts']] }
+    { type: 'rows', path: 'stats.items', add: 'Add number', max: 20, cols: [['value', 'Number'], ['label', 'What it counts']] }
   ] },
   { id: 'chapters', title: 'Chapter scoreboard', toggle: true, fields: [
     { path: 'chapters.title', label: 'Section title' },
@@ -2294,9 +2307,10 @@ var demoServer = (function () {
     show: { chapters: true, directory: true, events: true, news: true, marketplace: true, contact: true }, updated: ''
   };
   var chapters = saved.chapters || [
-    { name: 'Chapter A', day: 'Thursday', time: '8:00 AM', venue: 'Hotel Annapurna, Bhuj', leader: 'member1@example.com', active: true },
-    { name: 'Chapter B', day: 'Tuesday', time: '7:30 AM', venue: 'Kutch Chamber, Gandhidham', leader: 'member2@example.com', active: true },
-    { name: 'Chapter C', day: 'Friday', time: '8:30 AM', venue: 'Hotel Prince, Bhuj', leader: 'member3@example.com', active: true }
+    { name: 'Neptune', day: 'Thursday', time: '8:00 AM', venue: 'Hotel Annapurna, Bhuj', leader: '', active: true },
+    { name: 'Fortune', day: 'Tuesday', time: '7:30 AM', venue: 'Kutch Chamber, Gandhidham', leader: '', active: true },
+    { name: 'Genesis', day: 'Friday', time: '8:30 AM', venue: 'Hotel Prince, Bhuj', leader: '', active: true },
+    { name: 'Sharks', day: 'Saturday', time: '8:00 AM', venue: 'Bhuj', leader: '', active: true }
   ];
   function chapterList() {
     return chapters.filter(function (c) { return c.active !== false; }).map(function (c) {

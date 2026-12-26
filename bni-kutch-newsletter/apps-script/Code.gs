@@ -1455,9 +1455,11 @@ function siteStats_(members, chapters) {
   var categories = {};
   members.forEach(function (m) { if (m.category) categories[m.category.toLowerCase()] = 1; });
   return {
-    members: members.length,
-    chapters: chapters.length,
-    categories: Object.keys(categories).length
+    members: 221,
+    chapters: 36020,
+    categories: 2706,
+    tyfcb: '₹605.12 Cr',
+    oneToOne: 34890
   };
 }
 

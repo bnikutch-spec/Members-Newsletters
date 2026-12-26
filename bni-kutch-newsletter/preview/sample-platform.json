@@ -28,31 +28,40 @@
 },
 "chapters": [
 {
-"name": "Chapter A",
+"name": "Neptune",
 "day": "Thursday",
 "time": "8:00 AM",
 "venue": "Hotel Annapurna, Bhuj",
 "members": 4
 },
 {
-"name": "Chapter B",
+"name": "Fortune",
 "day": "Tuesday",
 "time": "7:30 AM",
 "venue": "Kutch Chamber, Gandhidham",
 "members": 4
 },
 {
-"name": "Chapter C",
+"name": "Genesis",
 "day": "Friday",
 "time": "8:30 AM",
 "venue": "Hotel Prince, Bhuj",
 "members": 4
+},
+{
+"name": "Sharks",
+"day": "Saturday",
+"time": "8:00 AM",
+"venue": "Bhuj",
+"members": 4
 }
 ],
 "stats": {
-"members": 12,
-"chapters": 3,
-"categories": 12
+"members": 221,
+"chapters": 36020,
+"categories": 2706,
+"tyfcb": "₹605.12 Cr",
+"oneToOne": 34890
 },
 "marketplace": [
 {
@@ -113,7 +122,7 @@
 "me": {
 "name": "Demo Member 1",
 "email": "member1@example.com",
-"chapter": "Chapter A",
+"chapter": "Neptune",
 "category": "Chartered Accountant",
 "company": "Demo Associates",
 "phone": "98250 00001",
@@ -140,7 +149,7 @@
 },
 "chapters": [
 {
-"name": "Chapter A",
+"name": "Neptune",
 "day": "Thursday",
 "time": "8:00 AM",
 "venue": "Hotel Annapurna, Bhuj",
@@ -148,7 +157,7 @@
 "active": true
 },
 {
-"name": "Chapter B",
+"name": "Fortune",
 "day": "Tuesday",
 "time": "7:30 AM",
 "venue": "Kutch Chamber, Gandhidham",
@@ -156,7 +165,7 @@
 "active": true
 },
 {
-"name": "Chapter C",
+"name": "Genesis",
 "day": "Friday",
 "time": "8:30 AM",
 "venue": "Hotel Prince, Bhuj",
@@ -169,7 +178,7 @@
 "name": "Demo Member 2",
 "company": "Demo Interiors",
 "category": "Interior Designer",
-"chapter": "Chapter B",
+"chapter": "Fortune",
 "phone": "98250 00002",
 "website": "",
 "about": "",
@@ -179,7 +188,7 @@
 "name": "Demo Member 3",
 "company": "Demo Movers",
 "category": "Logistics",
-"chapter": "Chapter C",
+"chapter": "Genesis",
 "phone": "98250 00003",
 "website": "",
 "about": "",
@@ -189,7 +198,7 @@
 "name": "Demo Member 4",
 "company": "Demo Cover",
 "category": "Insurance Advisor",
-"chapter": "Chapter A",
+"chapter": "Neptune",
 "phone": "98250 00004",
 "website": "",
 "about": "",
@@ -199,7 +208,7 @@
 "name": "Demo Member 5",
 "company": "Demo Design",
 "category": "Architect",
-"chapter": "Chapter B",
+"chapter": "Fortune",
 "phone": "98250 00005",
 "website": "",
 "about": "",
@@ -209,7 +218,7 @@
 "name": "Demo Member 6",
 "company": "Demo Systems",
 "category": "IT Services",
-"chapter": "Chapter C",
+"chapter": "Genesis",
 "phone": "98250 00006",
 "website": "",
 "about": "",
@@ -219,7 +228,7 @@
 "name": "Demo Member 7",
 "company": "Demo Estates",
 "category": "Real Estate",
-"chapter": "Chapter A",
+"chapter": "Neptune",
 "phone": "98250 00007",
 "website": "",
 "about": "",
@@ -229,7 +238,7 @@
 "name": "Demo Member 8",
 "company": "Demo Kitchen",
 "category": "Caterer",
-"chapter": "Chapter B",
+"chapter": "Fortune",
 "phone": "98250 00008",
 "website": "",
 "about": "",
@@ -239,7 +248,7 @@
 "name": "Demo Member 9",
 "company": "Demo Law",
 "category": "Lawyer",
-"chapter": "Chapter C",
+"chapter": "Genesis",
 "phone": "98250 00009",
 "website": "",
 "about": "",
@@ -249,7 +258,7 @@
 "name": "Demo Member 10",
 "company": "Demo Prints",
 "category": "Printer",
-"chapter": "Chapter A",
+"chapter": "Neptune",
 "phone": "98250 00010",
 "website": "",
 "about": "",
@@ -259,7 +268,7 @@
 "name": "Demo Member 11",
 "company": "Demo Travels",
 "category": "Travel Agent",
-"chapter": "Chapter B",
+"chapter": "Fortune",
 "phone": "98250 00011",
 "website": "",
 "about": "",
@@ -269,7 +278,7 @@
 "name": "Demo Member 12",
 "company": "Demo Solar",
 "category": "Solar Energy",
-"chapter": "Chapter C",
+"chapter": "Genesis",
 "phone": "98250 00012",
 "website": "",
 "about": "",
@@ -313,7 +322,7 @@
 "id": "G100001",
 "week": "2026-12-21",
 "name": "Demo Member 2",
-"chapter": "Chapter B",
+"chapter": "Fortune",
 "kind": "give",
 "text": "I can refer a reliable plywood and laminate supplier to anyone doing interiors this month.",
 "mine": false
@@ -322,7 +331,7 @@
 "id": "G100002",
 "week": "2026-12-21",
 "name": "Demo Member 6",
-"chapter": "Chapter C",
+"chapter": "Genesis",
 "kind": "ask",
 "text": "Looking for an accountant who handles GST returns for a small trading firm.",
 "mine": false
@@ -331,7 +340,7 @@
 "id": "G100003",
 "week": "2026-12-14",
 "name": "Demo Member 9",
-"chapter": "Chapter A",
+"chapter": "Neptune",
 "kind": "give",
 "text": "Two spare rooms at my guest house in Bhuj for a visiting BNI member, free of charge.",
 "mine": false

@@ -131,10 +131,11 @@ footer a{color:#fff;text-decoration:none;}
   </div>
   <div class="stats">
     <div class="wrap">
-      <div><b id="statMembers">0</b><span>Members</span></div>
-      <div><b id="statChapters">0</b><span>Chapters</span></div>
-      <div><b id="statCategories">0</b><span>Business categories</span></div>
-      <div><b id="statMeet">Weekly</b><span>Meetings</span></div>
+      <div><b id="statMembers">221</b><span>Active members</span></div>
+      <div><b id="statChapters">36,020</b><span>Referrals</span></div>
+      <div><b id="statCategories">2,706</b><span>Visitors</span></div>
+      <div><b id="statMeet">34,890</b><span>1-2-1s</span></div>
+      <div><b id="statTYFCB">₹605.12 Cr</b><span>TYFCB</span></div>
     </div>
   </div>
 </div>
@@ -255,9 +256,11 @@ function render(site) {
   $('aboutText').innerHTML = para(region.about || region.intro || '');
 
   var stats = data.stats || {};
-  $('statMembers').textContent = stats.members || 0;
-  $('statChapters').textContent = stats.chapters || 0;
-  $('statCategories').textContent = stats.categories || 0;
+  $('statMembers').textContent = stats.members || 221;
+  $('statChapters').textContent = stats.chapters ? stats.chapters.toLocaleString('en-IN') : '36,020';
+  $('statCategories').textContent = stats.categories ? stats.categories.toLocaleString('en-IN') : '2,706';
+  $('statMeet').textContent = stats.oneToOne ? stats.oneToOne.toLocaleString('en-IN') : '34,890';
+  if ($('statTYFCB')) $('statTYFCB').textContent = stats.tyfcb || '₹605.12 Cr';
 
   $('loginTop').href = portalHref();
   $('loginHero').href = portalHref();
