@@ -1,0 +1,362 @@
+{
+"site": {
+"region": {
+"name": "BNI Kutch",
+"motto": "Givers Gain.",
+"headline": "Business people from Kutch, passing each other work",
+"intro": "One table, one purpose: to help each other grow. Members meet every week to build trust and pass qualified referrals.",
+"about": "BNI Kutch is part of BNI, the world’s largest business networking organisation. Members meet over breakfast, learn what each other does, and pass business to people they have come to trust.\n\nOnly one person from each business category joins a chapter, so members never compete with each other at the table.",
+"email": "hello@bnikutch.example",
+"phone": "+91 98250 00000",
+"whatsapp": "919825000000",
+"address": "Hotel Annapurna, Bhuj",
+"meeting": "Every Thursday, 8:00 AM",
+"joining": "If you would like a seat at the table, write to us and we will invite you to a meeting as a visitor.",
+"facebook": "",
+"instagram": "",
+"linkedin": "",
+"youtube": "",
+"show": {
+"chapters": true,
+"directory": true,
+"events": true,
+"news": true,
+"marketplace": true,
+"contact": true
+},
+"updated": ""
+},
+"chapters": [
+{
+"name": "Chapter A",
+"day": "Thursday",
+"time": "8:00 AM",
+"venue": "Hotel Annapurna, Bhuj",
+"members": 4
+},
+{
+"name": "Chapter B",
+"day": "Tuesday",
+"time": "7:30 AM",
+"venue": "Kutch Chamber, Gandhidham",
+"members": 4
+},
+{
+"name": "Chapter C",
+"day": "Friday",
+"time": "8:30 AM",
+"venue": "Hotel Prince, Bhuj",
+"members": 4
+}
+],
+"stats": {
+"members": 12,
+"chapters": 3,
+"categories": 12
+},
+"marketplace": [
+{
+"id": "L100001",
+"name": "Demo Member 3",
+"company": "Demo Movers",
+"category": "Logistics",
+"offer": "Household and commercial shifting across Kutch, with packing and insurance included.",
+"phone": "98250 00003",
+"website": "",
+"updated": "19 Dec 2026, 10:00 AM"
+},
+{
+"id": "L100002",
+"name": "Demo Member 8",
+"company": "Demo Kitchen",
+"category": "Caterer",
+"offer": "Wedding and corporate catering, 50 to 1,500 guests, Jain and Gujarati menus.",
+"phone": "98250 00008",
+"website": "",
+"updated": "17 Dec 2026, 6:15 PM"
+},
+{
+"id": "L100003",
+"name": "Demo Member 5",
+"company": "Demo Design",
+"category": "Architect",
+"offer": "Home and office plans, 3D views and municipal drawings for Kutch plots.",
+"phone": "98250 00005",
+"website": "",
+"updated": "15 Dec 2026, 9:30 AM"
+}
+],
+"news": [
+{
+"id": "sample-dec",
+"title": "BNI Kutch Newsletter — December 2026",
+"label": "December 2026",
+"summary": "Closing the year",
+"date": "05 Dec 2026",
+"url": "?page=news&issue=sample-dec"
+},
+{
+"id": "sample-nov",
+"title": "BNI Kutch Newsletter — November 2026",
+"label": "November 2026",
+"summary": "Referrals and results",
+"date": "05 Nov 2026",
+"url": "?page=news&issue=sample-nov"
+}
+],
+"events": [],
+"newsUrl": "?page=news",
+"portalUrl": "?page=portal",
+"loginNote": "Members: sign in with the email address you gave BNI."
+},
+"portal": {
+"me": {
+"name": "Demo Member 1",
+"email": "member1@example.com",
+"chapter": "Chapter A",
+"category": "Chartered Accountant",
+"company": "Demo Associates",
+"phone": "98250 00001",
+"website": "",
+"about": "",
+"role": "member",
+"directory": true
+},
+"region": {
+"name": "BNI Kutch",
+"motto": "Givers Gain.",
+"email": "hello@bnikutch.example",
+"phone": "+91 98250 00000",
+"whatsapp": "919825000000",
+"meeting": "Every Thursday, 8:00 AM",
+"show": {
+"chapters": true,
+"directory": true,
+"events": true,
+"news": true,
+"marketplace": true,
+"contact": true
+}
+},
+"chapters": [
+{
+"name": "Chapter A",
+"day": "Thursday",
+"time": "8:00 AM",
+"venue": "Hotel Annapurna, Bhuj",
+"leader": "",
+"active": true
+},
+{
+"name": "Chapter B",
+"day": "Tuesday",
+"time": "7:30 AM",
+"venue": "Kutch Chamber, Gandhidham",
+"leader": "",
+"active": true
+},
+{
+"name": "Chapter C",
+"day": "Friday",
+"time": "8:30 AM",
+"venue": "Hotel Prince, Bhuj",
+"leader": "",
+"active": true
+}
+],
+"directory": [
+{
+"name": "Demo Member 2",
+"company": "Demo Interiors",
+"category": "Interior Designer",
+"chapter": "Chapter B",
+"phone": "98250 00002",
+"website": "",
+"about": "",
+"email": "member2@example.com"
+},
+{
+"name": "Demo Member 3",
+"company": "Demo Movers",
+"category": "Logistics",
+"chapter": "Chapter C",
+"phone": "98250 00003",
+"website": "",
+"about": "",
+"email": "member3@example.com"
+},
+{
+"name": "Demo Member 4",
+"company": "Demo Cover",
+"category": "Insurance Advisor",
+"chapter": "Chapter A",
+"phone": "98250 00004",
+"website": "",
+"about": "",
+"email": "member4@example.com"
+},
+{
+"name": "Demo Member 5",
+"company": "Demo Design",
+"category": "Architect",
+"chapter": "Chapter B",
+"phone": "98250 00005",
+"website": "",
+"about": "",
+"email": "member5@example.com"
+},
+{
+"name": "Demo Member 6",
+"company": "Demo Systems",
+"category": "IT Services",
+"chapter": "Chapter C",
+"phone": "98250 00006",
+"website": "",
+"about": "",
+"email": "member6@example.com"
+},
+{
+"name": "Demo Member 7",
+"company": "Demo Estates",
+"category": "Real Estate",
+"chapter": "Chapter A",
+"phone": "98250 00007",
+"website": "",
+"about": "",
+"email": "member7@example.com"
+},
+{
+"name": "Demo Member 8",
+"company": "Demo Kitchen",
+"category": "Caterer",
+"chapter": "Chapter B",
+"phone": "98250 00008",
+"website": "",
+"about": "",
+"email": "member8@example.com"
+},
+{
+"name": "Demo Member 9",
+"company": "Demo Law",
+"category": "Lawyer",
+"chapter": "Chapter C",
+"phone": "98250 00009",
+"website": "",
+"about": "",
+"email": "member9@example.com"
+},
+{
+"name": "Demo Member 10",
+"company": "Demo Prints",
+"category": "Printer",
+"chapter": "Chapter A",
+"phone": "98250 00010",
+"website": "",
+"about": "",
+"email": "member10@example.com"
+},
+{
+"name": "Demo Member 11",
+"company": "Demo Travels",
+"category": "Travel Agent",
+"chapter": "Chapter B",
+"phone": "98250 00011",
+"website": "",
+"about": "",
+"email": "member11@example.com"
+},
+{
+"name": "Demo Member 12",
+"company": "Demo Solar",
+"category": "Solar Energy",
+"chapter": "Chapter C",
+"phone": "98250 00012",
+"website": "",
+"about": "",
+"email": "member12@example.com"
+}
+],
+"listings": [
+{
+"id": "L100001",
+"name": "Demo Member 3",
+"company": "Demo Movers",
+"category": "Logistics",
+"offer": "Household and commercial shifting across Kutch, with packing and insurance included.",
+"phone": "98250 00003",
+"website": "",
+"updated": "19 Dec 2026, 10:00 AM"
+},
+{
+"id": "L100002",
+"name": "Demo Member 8",
+"company": "Demo Kitchen",
+"category": "Caterer",
+"offer": "Wedding and corporate catering, 50 to 1,500 guests, Jain and Gujarati menus.",
+"phone": "98250 00008",
+"website": "",
+"updated": "17 Dec 2026, 6:15 PM"
+},
+{
+"id": "L100003",
+"name": "Demo Member 5",
+"company": "Demo Design",
+"category": "Architect",
+"offer": "Home and office plans, 3D views and municipal drawings for Kutch plots.",
+"phone": "98250 00005",
+"website": "",
+"updated": "15 Dec 2026, 9:30 AM"
+}
+],
+"giveask": [
+{
+"id": "G100001",
+"week": "2026-12-21",
+"name": "Demo Member 2",
+"chapter": "Chapter B",
+"kind": "give",
+"text": "I can refer a reliable plywood and laminate supplier to anyone doing interiors this month.",
+"mine": false
+},
+{
+"id": "G100002",
+"week": "2026-12-21",
+"name": "Demo Member 6",
+"chapter": "Chapter C",
+"kind": "ask",
+"text": "Looking for an accountant who handles GST returns for a small trading firm.",
+"mine": false
+},
+{
+"id": "G100003",
+"week": "2026-12-14",
+"name": "Demo Member 9",
+"chapter": "Chapter A",
+"kind": "give",
+"text": "Two spare rooms at my guest house in Bhuj for a visiting BNI member, free of charge.",
+"mine": false
+}
+],
+"news": [
+{
+"id": "sample-dec",
+"title": "BNI Kutch Newsletter — December 2026",
+"label": "December 2026",
+"summary": "Closing the year",
+"date": "05 Dec 2026",
+"url": "?page=news&issue=sample-dec"
+},
+{
+"id": "sample-nov",
+"title": "BNI Kutch Newsletter — November 2026",
+"label": "November 2026",
+"summary": "Referrals and results",
+"date": "05 Nov 2026",
+"url": "?page=news&issue=sample-nov"
+}
+],
+"newsUrl": "?page=news",
+"meChapterNote": "",
+"today": "2026-12-22"
+}
+}
